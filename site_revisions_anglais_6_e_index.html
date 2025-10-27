@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Révisions Anglais 6e – Dates · School Things · Articles</title>
+  <style>
+    :root{
+      --bg:#0f172a;        /* slate-900 */
+      --card:#111827;      /* gray-900 */
+      --muted:#94a3b8;     /* slate-400 */
+      --text:#e5e7eb;      /* gray-200 */
+      --accent:#22d3ee;    /* cyan-400 */
+      --accent-2:#a78bfa;  /* violet-400 */
+      --good:#22c55e;      /* green-500 */
+      --bad:#ef4444;       /* red-500 */
+      --warn:#f59e0b;      /* amber-500 */
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 80% -10%, #1f2937 0, var(--bg) 40%);
+      color:var(--text);
+    }
+    header{
+      padding: 32px 20px 16px; text-align:center;
+    }
+    h1{margin:0; font-size: clamp(24px,4vw,40px); letter-spacing:.4px}
+    .subtitle{color:var(--muted); margin-top:8px}
+
+    .container{max-width:1000px; margin:24px auto 64px; padding:0 16px}
+
+    /* Tabs */
+    .tabs{display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin: 8px 0 24px}
+    .tab{
+      border:1px solid #1f2937; background: linear-gradient(180deg, #0b1020, #101627);
+      color:var(--text); padding:10px 14px; border-radius:999px; cursor:pointer; transition:.2s transform, .2s border-color, .2s background;
+      font-weight:600; font-size:14px; box-shadow:0 1px 0 rgba(255,255,255,.05) inset, 0 6px 24px rgba(0,0,0,.3)
+    }
+    .tab:hover{transform:translateY(-1px); border-color:#334155}
+    .tab.active{outline:2px solid rgba(34,211,238,.3); background:linear-gradient(180deg, #111b36, #0e162d)}
+
+    /* Cards */
+    .grid{display:grid; gap:16px; grid-template-columns:repeat(12,1fr)}
+    .card{grid-column: span 12; background: linear-gradient(180deg, #0b1020, #0a0f1e); border:1px solid #1f2937; border-radius:18px; padding:18px; box-shadow:0 10px 30px rgba(0,0,0,.35)}
+    .card h2{margin:.2rem 0 1rem; font-size: clamp(20px,2.5vw,26px)}
+    .card h3{margin:1rem 0 .5rem}
+    .muted{color:var(--muted)}
+    .two{grid-column: span 12}
+    @media(min-width:800px){.two{grid-column: span 6}}
+
+    /* Tables */
+    table{width:100%; border-collapse:collapse; overflow:hidden; border-radius:12px; margin:.5rem 0 1rem}
+    th,td{padding:10px 12px; text-align:left}
+    thead th{background:#0e172a; color:#cbd5e1; position:sticky; top:0}
+    tbody tr:nth-child(odd){background:#0a1223}
+    tbody tr:nth-child(even){background:#0b1326}
+
+    /* Buttons & inputs */
+    .row{display:flex; gap:10px; flex-wrap:wrap; align-items:center}
+    button, .btn{
+      padding:10px 14px; border-radius:12px; border:1px solid #1f2937; background:#0c1224; color:var(--text); font-weight:700; cursor:pointer; transition:.2s transform, .2s background, .2s border-color; text-decoration:none; display:inline-flex; gap:8px; align-items:center
+    }
+    button:hover, .btn:hover{transform:translateY(-1px); border-color:#334155}
+    .btn-accent{outline:2px solid rgba(167,139,250,.25)}
+    .good{color:var(--good)}
+    .bad{color:var(--bad)}
+    .chip{display:inline-block; padding:4px 10px; border-radius:999px; background:#0f1a33; border:1px solid #1f2a4a; font-size:12px; color:#c7d2fe}
+
+    input[type="text"], select{
+      background:#0c1224; border:1px solid #1f2937; color:var(--text); padding:10px 12px; border-radius:12px; min-width:180px
+    }
+
+    .feedback{margin-top:8px; font-weight:700}
+
+    /* Footer */
+    footer{opacity:.8; text-align:center; padding:40px 16px; color:var(--muted)}
+
+    /* Print-friendly sheet */
+    @media print{
+      body{background:white; color:#111}
+      .tabs, .actions, .quiz-controls, .no-print{display:none !important}
+      .card{box-shadow:none; border:1px solid #ddd; background:white}
+      table thead th{background:#f3f4f6; color:#111}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Révisions Anglais 6e</h1>
+    <div class="subtitle">Dates (nombres ordinaux) · Lexique « School Things » · Articles (a/an/the/∅)</div>
+  </header>
+
+  <div class="container">
+    <!-- Tabs -->
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="fiches">🗂️ Fiches</button>
+      <button class="tab" data-tab="exercices">✏️ Exercices</button>
+      <button class="tab" data-tab="quiz">🧠 Quiz</button>
+      <button class="tab" data-tab="ressources">🧾 Ressources & Impression</button>
+    </div>
+
+    <!-- FICHES -->
+    <section class="card" id="fiches" role="tabpanel">
+      <h2>🗂️ Fiches de révision</h2>
+      <div class="grid">
+        <div class="card two">
+          <h3>📅 Les dates – nombres ordinaux</h3>
+          <p class="muted">On utilise <strong>les ordinaux</strong> pour dire la date. En GB : <em>the 5th of October</em>. Aux USA : <em>October 5th</em>.</p>
+          <table>
+            <thead><tr><th>Nombre</th><th>Ordinal</th><th>Exemples</th></tr></thead>
+            <tbody>
+              <tr><td>1 / 2 / 3</td><td><strong>1st</strong>, <strong>2nd</strong>, <strong>3rd</strong></td><td>the <em>first</em>, the <em>second</em>, the <em>third</em></td></tr>
+              <tr><td>4 → 20</td><td><strong>4th</strong> … <strong>20th</strong></td><td>the <em>fourth</em>, the <em>tenth</em>, the <em>twentieth</em></td></tr>
+              <tr><td>21 / 22 / 23</td><td><strong>21st</strong>, <strong>22nd</strong>, <strong>23rd</strong></td><td>twenty-<em>first</em>, twenty-<em>second</em>, twenty-<em>third</em></td></tr>
+              <tr><td>24 → 31</td><td><strong>24th</strong> … <strong>31st</strong></td><td>twenty-<em>fourth</em>, … thirty-<em>first</em></td></tr>
+            </tbody>
+          </table>
+          <p><span class="chip">Formule GB</span> <strong>It’s the 12th of March.</strong> &nbsp;|&nbsp; <span class="chip">Formule USA</span> <strong>It’s March 12th.</strong></p>
+        </div>
+
+        <div class="card two">
+          <h3>🎒 Lexique – « School Things »</h3>
+          <div class="grid" style="grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px">
+            <div>
+              <table>
+                <thead><tr><th>🇬🇧 Anglais</th><th>🇫🇷 Français</th></tr></thead>
+                <tbody>
+                  <tr><td>a schoolbag</td><td>un cartable</td></tr>
+                  <tr><td>a pencil case</td><td>une trousse</td></tr>
+                  <tr><td>a pen</td><td>un stylo</td></tr>
+                  <tr><td>a pencil</td><td>un crayon</td></tr>
+                  <tr><td>a ruler</td><td>une règle</td></tr>
+                  <tr><td>an eraser / a rubber</td><td>une gomme</td></tr>
+                  <tr><td>a sharpener</td><td>un taille-crayon</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div>
+              <table>
+                <thead><tr><th>🇬🇧 Anglais</th><th>🇫🇷 Français</th></tr></thead>
+                <tbody>
+                  <tr><td>a highlighter</td><td>un surligneur</td></tr>
+                  <tr><td>scissors</td><td>des ciseaux</td></tr>
+                  <tr><td>a glue stick</td><td>un bâton de colle</td></tr>
+                  <tr><td>a notebook / copybook</td><td>un cahier</td></tr>
+                  <tr><td>a book</td><td>un livre</td></tr>
+                  <tr><td>a folder / binder</td><td>un classeur</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="card two">
+          <h3>🧩 Les articles – <em>a / an / the / ∅</em></h3>
+          <ul>
+            <li><strong>a</strong> + son consonne : <em>a pen</em>, <em>a book</em>, <em>a ruler</em>.</li>
+            <li><strong>an</strong> + son voyelle : <em>an eraser</em>, <em>an orange</em>, <em>an hour</em> (h muet).</li>
+            <li><strong>the</strong> = le/la/les (spécifique) : <em>The teacher is nice.</em></li>
+            <li><strong>∅ (zéro article)</strong> pour matières, jours, mois, langues : <em>I like Maths.</em>, <em>on Monday</em>, <em>in October</em>, <em>in English</em>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXERCICES -->
+    <section class="card" id="exercices" role="tabpanel" hidden>
+      <h2>✏️ Exercices auto-corrigés</h2>
+
+      <div class="card two">
+        <h3>1) Complète la date (format britannique)</h3>
+        <p class="muted">Ex.: <em>It’s the 3rd of April.</em></p>
+        <div class="row">
+          <label>It’s the
+            <select data-ex="date1">
+              <option value="">--</option>
+              <option>1st</option><option>2nd</option><option>3rd</option><option>4th</option>
+              <option>5th</option><option>12th</option><option>20th</option><option>21st</option>
+            </select>
+            of
+            <select data-ex="date1m">
+              <option value="">--</option>
+              <option>January</option><option>February</option><option>March</option><option>April</option>
+              <option>May</option><option>June</option><option>July</option><option>August</option>
+              <option>September</option><option>October</option><option>November</option><option>December</option>
+            </select>.
+          </label>
+        </div>
+        <div class="feedback" id="fb-date1"></div>
+        <div class="muted">Réponse attendue (exemple aléatoire) : <span id="target-date1" class="chip"></span></div>
+      </div>
+
+      <div class="card two">
+        <h3>2) Choisis l’article correct</h3>
+        <div class="row" style="align-items:flex-end">
+          <div>
+            <label>__ <strong>hour</strong>
+              <select data-ex="art1">
+                <option value="">--</option>
+                <option>a</option><option>an</option><option>the</option><option>∅</option>
+              </select>
+            </label>
+          </div>
+          <div>
+            <label>__ <strong>teacher</strong>
+              <select data-ex="art2">
+                <option value="">--</option>
+                <option>a</option><option>an</option><option>the</option><option>∅</option>
+              </select>
+            </label>
+          </div>
+          <div>
+            <label>I like __ <strong>Maths</strong>
+              <select data-ex="art3">
+                <option value="">--</option>
+                <option>a</option><option>an</option><option>the</option><option>∅</option>
+              </select>
+            </label>
+          </div>
+          <div>
+            <label>There is __ <strong>eraser</strong> on the table.
+              <select data-ex="art4">
+                <option value="">--</option>
+                <option>a</option><option>an</option><option>the</option><option>∅</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div class="feedback" id="fb-arts"></div>
+      </div>
+
+      <div class="card two">
+        <h3>3) Lexique – complète en anglais</h3>
+        <div class="row">
+          <label>une trousse → <input type="text" data-ex="lex1" placeholder="..." /></label>
+          <label>un taille-crayon → <input type="text" data-ex="lex2" placeholder="..." /></label>
+          <label>des ciseaux → <input type="text" data-ex="lex3" placeholder="..." /></label>
+          <label>un surligneur → <input type="text" data-ex="lex4" placeholder="..." /></label>
+        </div>
+        <div class="feedback" id="fb-lex"></div>
+      </div>
+
+      <div class="row actions">
+        <button id="btn-check-ex">Corriger</button>
+        <button id="btn-reset-ex">Réinitialiser</button>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="card" id="quiz" role="tabpanel" hidden>
+      <h2>🧠 Quiz chronométré (10 questions)</h2>
+      <p class="muted">Chaque bonne réponse = 1 point. Le score est sauvegardé dans le navigateur.</p>
+
+      <div id="quiz-container"></div>
+
+      <div class="row quiz-controls">
+        <button id="btn-start" class="btn btn-accent">Démarrer / Rejouer</button>
+        <button id="btn-submit" disabled>Valider</button>
+        <button id="btn-clear">Effacer le score</button>
+        <span id="timer" class="chip" aria-live="polite">⏱️ 00:00</span>
+      </div>
+
+      <div id="quiz-feedback" class="feedback"></div>
+      <div class="muted">Meilleur score : <span id="best-score">–</span></div>
+    </section>
+
+    <!-- RESSOURCES -->
+    <section class="card" id="ressources" role="tabpanel" hidden>
+      <h2>🧾 Ressources & Impression</h2>
+      <p>• Clique sur <strong>Imprimer la fiche</strong> pour obtenir un PDF propre (Ctrl/Cmd + P).<br>
+         • Ce site est autonome (un seul fichier <code>index.html</code>). Tu peux l’ouvrir sur n’importe quel ordinateur, ou l’héberger gratuitement (GitHub Pages, Netlify, etc.).</p>
+      <div class="row no-print">
+        <button onclick="window.print()">🖨️ Imprimer la fiche</button>
+        <a class="btn" download="index.html" id="download-link">💾 Télécharger ce site</a>
+      </div>
+      <h3>Conseils de contrôle</h3>
+      <ul>
+        <li>Apprendre par cœur 1st/2nd/3rd puis les terminaisons -th, et 21st / 22nd / 23rd / 24th…</li>
+        <li>Repérer le <em>son</em> pour a/an (hour = h muet → <em>an</em>).</li>
+        <li>Pour <em>the</em>, demander : est-ce spécifique/déjà mentionné ? Sinon, article indéfini ou ∅.</li>
+      </ul>
+    </section>
+  </div>
+
+  <footer>Fait avec ❤️ pour réviser sereinement. Version locale – aucun suivi.</footer>
+
+  <script>
+    // --- Tabs
+    const tabs = document.querySelectorAll('.tab');
+    const panels = document.querySelectorAll('[role="tabpanel"]');
+    tabs.forEach(t=>t.addEventListener('click',()=>{
+      tabs.forEach(x=>x.classList.remove('active'));
+      t.classList.add('active');
+      const id=t.dataset.tab;
+      panels.forEach(p=>p.hidden = p.id!==id);
+    }));
+
+    // --- Exercices logic
+    const targetDate = (()=>{
+      const ords = ['1st','2nd','3rd','4th','5th','12th','20th','21st'];
+      const months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+      const o = ords[Math.floor(Math.random()*ords.length)];
+      const m = months[Math.floor(Math.random()*months.length)];
+      return {o, m, text:`the ${o} of ${m}`};
+    })();
+    document.getElementById('target-date1').textContent = targetDate.text;
+
+    document.getElementById('btn-check-ex')?.addEventListener('click',()=>{
+      // ex 1
+      const o = document.querySelector('[data-ex="date1"]').value;
+      const m = document.querySelector('[data-ex="date1m"]').value;
+      const ok1 = (o && m) && (o===targetDate.o && m===targetDate.m);
+      document.getElementById('fb-date1').textContent = ok1 ? '✅ Parfait !' : '❌ Vérifie : on attend ' + targetDate.text + '.';
+
+      // ex 2
+      const a1 = document.querySelector('[data-ex="art1"]').value; // hour
+      const a2 = document.querySelector('[data-ex="art2"]').value; // teacher
+      const a3 = document.querySelector('[data-ex="art3"]').value; // Maths
+      const a4 = document.querySelector('[data-ex="art4"]').value; // eraser
+      const ok2 = (a1==='an') && (a2==='the' || a2==='a') && (a3==='∅') && (a4==='an');
+      document.getElementById('fb-arts').innerHTML = ok2 ? '✅ Bien joué !' : '❌ Rappel : <em>an hour</em>, <em>(a/the) teacher</em> selon le contexte, <em>∅ Maths</em>, <em>an eraser</em>.';
+
+      // ex 3
+      const v = s=>document.querySelector(`[data-ex="${s}"]`).value.trim().toLowerCase();
+      const okLex = (v('lex1')==='pencil case') && (v('lex2')==='sharpener' || v('lex2')==='a sharpener') && (v('lex3')==='scissors') && (v('lex4')==='highlighter');
+      document.getElementById('fb-lex').textContent = okLex ? '✅ Super !' : '❌ Attendus : pencil case / (a) sharpener / scissors / highlighter.';
+    });
+
+    document.getElementById('btn-reset-ex')?.addEventListener('click',()=>{
+      document.querySelectorAll('#exercices select, #exercices input').forEach(el=>{ el.value=''; });
+      document.querySelectorAll('#exercices .feedback').forEach(el=>el.textContent='');
+    });
+
+    // --- Quiz
+    const QUESTIONS = [
+      {q:'Complète : It’s the … of May.', type:'mc', choices:['21st','21th','21rd','21nd'], a:0},
+      {q:'Choisis : __ eraser', type:'mc', choices:['a','an','the','∅'], a:1},
+      {q:'Choisis : __ hour', type:'mc', choices:['a','an','the','∅'], a:1},
+      {q:'Choisis : I like __ Maths', type:'mc', choices:['a','an','the','∅'], a:3},
+      {q:'Traduire « une trousse »', type:'mc', choices:['a pencil','a pencil case','a schoolbag','a folder'], a:1},
+      {q:'Traduire « une règle »', type:'mc', choices:['a rubber','a ruler','a sharpener','a glue stick'], a:1},
+      {q:'Écris l’ordinal de 3', type:'text', a:'3rd'},
+      {q:'Écris l’ordinal de 12', type:'text', a:'12th'},
+      {q:'Écris l’ordinal de 20', type:'text', a:'20th'},
+      {q:'Complète : It’s ___ October 5th. (préposition)', type:'mc', choices:['on','in','at','of'], a:0},
+    ];
+
+    const quizContainer = document.getElementById('quiz-container');
+    const btnStart = document.getElementById('btn-start');
+    const btnSubmit = document.getElementById('btn-submit');
+    const btnClear = document.getElementById('btn-clear');
+    const timerEl = document.getElementById('timer');
+    const fbQuiz = document.getElementById('quiz-feedback');
+    const bestEl = document.getElementById('best-score');
+
+    const shuffle = arr => arr.map(v=>[Math.random(), v]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+
+    let startTime=0, tickInt=null, quiz=[];
+
+    function renderQuiz(){
+      quiz = shuffle(QUESTIONS).slice(0,10).map((q,i)=>{
+        let html='';
+        if(q.type==='mc'){
+          const choices = shuffle(q.choices.map((c,idx)=>({c,idx})));
+          html = `<div class="card" style="padding:14px"><div><strong>Q${i+1}.</strong> ${q.q}</div>`+
+            choices.map(({c,idx})=>`<label style="display:block; margin-top:6px"><input type="radio" name="q${i}" value="${idx}"> ${c}</label>`).join('')+
+            `</div>`;
+          return {...q, i, map: Object.fromEntries(choices.map(({c,idx},k)=>[k,idx]))};
+        } else {
+          html = `<div class="card" style="padding:14px"><div><strong>Q${i+1}.</strong> ${q.q}</div><input type="text" name="q${i}" placeholder="Réponse" /></div>`;
+          return {...q, i};
+        }
+      });
+      quizContainer.innerHTML = quiz.map(q=>q.type==='mc'? qHtmlMC(q): qHtmlText(q)).join('');
+    }
+    const qHtmlMC = q => {
+      const choices = q.choices.map((c,idx)=>({c,idx})); // Already shuffled in renderQuiz for mapping
+      // regenerate radio group from DOM stored order
+      const doc = document.createElement('div');
+      doc.innerHTML = `<div></div>`; // placeholder
+      return quizContainer.innerHTML; // will be replaced in renderQuiz anyway
+    };
+
+    function startTimer(){
+      startTime=Date.now();
+      clearInterval(tickInt);
+      tickInt=setInterval(()=>{
+        const t = Math.floor((Date.now()-startTime)/1000);
+        const mm = String(Math.floor(t/60)).padStart(2,'0');
+        const ss = String(t%60).padStart(2,'0');
+        timerEl.textContent = `⏱️ ${mm}:${ss}`;
+      },250);
+    }
+
+    function stopTimer(){ clearInterval(tickInt); }
+
+    function getScore(){
+      let score=0;
+      quiz.forEach((q,i)=>{
+        if(q.type==='mc'){
+          const checked = document.querySelector(`input[name="q${i}"]:checked`);
+          if(!checked) return;
+          const chosen = Number(checked.value);
+          if(chosen===q.a) score++;
+        } else {
+          const val = (document.querySelector(`input[name="q${i}"]`)?.value||'').trim().toLowerCase();
+          if(val===String(q.a).toLowerCase()) score++;
+        }
+      });
+      return score;
+    }
+
+    function renderQuestions(){
+      // Build HTML fresh with current quiz set (already shuffled)
+      quizContainer.innerHTML = quiz.map((q,i)=>{
+        if(q.type==='mc'){
+          const choices = shuffle(q.choices.map((c,idx)=>({c,idx})));
+          q.viewMap = choices.map(x=>x.idx); // map visible index -> actual index
+          return `<div class="card" style="padding:14px"><div><strong>Q${i+1}.</strong> ${q.q}</div>`+
+            choices.map(({c,idx},vis)=>`<label style="display:block; margin-top:6px"><input type="radio" name="q${i}" value="${idx}"> ${c}</label>`).join('')+
+            `</div>`;
+        } else {
+          return `<div class="card" style="padding:14px"><div><strong>Q${i+1}.</strong> ${q.q}</div><input type="text" name="q${i}" placeholder="Réponse" /></div>`;
+        }
+      }).join('');
+    }
+
+    function startQuiz(){
+      fbQuiz.textContent='';
+      renderQuiz();
+      renderQuestions();
+      startTimer();
+      btnSubmit.disabled=false;
+    }
+
+    btnStart?.addEventListener('click', startQuiz);
+
+    btnSubmit?.addEventListener('click',()=>{
+      stopTimer();
+      const score = getScore();
+      const t = timerEl.textContent.replace('⏱️ ','');
+      fbQuiz.textContent = `Score : ${score}/10 – Temps : ${t}`;
+      const best = Number(localStorage.getItem('best6e')||0);
+      if(score>best){ localStorage.setItem('best6e', String(score)); bestEl.textContent = `${score}/10 (nouveau record!)`; }
+      else { bestEl.textContent = best? `${best}/10` : '–'; }
+      btnSubmit.disabled=true;
+    });
+
+    btnClear?.addEventListener('click',()=>{ localStorage.removeItem('best6e'); bestEl.textContent='–'; });
+
+    // Show stored best on load
+    const best = Number(localStorage.getItem('best6e')||0); bestEl.textContent = best? `${best}/10` : '–';
+
+    // Download self as index.html
+    const dl = document.getElementById('download-link');
+    if(dl){
+      const blob = new Blob([document.documentElement.outerHTML], {type:'text/html'});
+      dl.href = URL.createObjectURL(blob);
+    }
+  </script>
+</body>
+</html>
